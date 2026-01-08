@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{% url 'page1' %}">Мой сайт</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Переключить навигацию">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'page1' %}">Страница 1</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'page2' %}">Страница 2</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'page3' %}">Страница 3</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'page4' %}">Страница 4</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

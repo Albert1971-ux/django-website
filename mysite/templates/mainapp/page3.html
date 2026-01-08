@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Страница 3{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Страница 3</h1>
+<p class="lead">Третья страница с карточками.</p>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Карточка 1</h5>
+        <p class="card-text">Описание первой карточки.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Карточка 2</h5>
+        <p class="card-text">Описание второй карточки.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Карточка 3</h5>
+        <p class="card-text">Описание третьей карточки.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

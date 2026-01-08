@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Страница 4{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Страница 4</h1>
+<p class="lead">Четвёртая страница, например контакты.</p>
+
+<form class="row g-3">
+  <div class="col-md-6">
+    <label class="form-label">Имя</label>
+    <input type="text" class="form-control">
+  </div>
+  <div class="col-md-6">
+    <label class="form-label">Email</label>
+    <input type="email" class="form-control">
+  </div>
+  <div class="col-12">
+    <label class="form-label">Сообщение</label>
+    <textarea class="form-control" rows="3"></textarea>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Отправить</button>
+  </div>
+</form>
+{% endblock %}
